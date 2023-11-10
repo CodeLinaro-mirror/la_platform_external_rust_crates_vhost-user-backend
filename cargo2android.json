@@ -1,7 +1,0 @@
-{
-  "run": true,
-  "dep-suffixes": {
-    "vhost": "_android",
-    "vm_memory": "_android"
-  }
-}
